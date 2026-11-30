@@ -1,0 +1,7 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+images:
+- digest: sha256:739e529e3b7c8bc64875a64e93f8377d776c9d95826042c5a34e85faf5d66911
+  name: ghcr.io/ever-sandbox/saudacao-api
+kind: Kustomization
+resources:
+- ../../base
