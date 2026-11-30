@@ -1,0 +1,8 @@
+alvo: saudacao-api
+assinada: false
+candidata: 1
+commit: 72557839e790c7c1fc319b566677bc7dc9fa1636
+digest: sha256:739e529e3b7c8bc64875a64e93f8377d776c9d95826042c5a34e85faf5d66911
+execucao: https://github.com/ever-sandbox/tutorial-validacao/actions/runs/46331173954
+imagem: ghcr.io/ever-sandbox/saudacao-api
+versao: 0.1.0
