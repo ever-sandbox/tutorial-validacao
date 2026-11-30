@@ -1,0 +1,10 @@
+# Candidata gerada pelo Hermes. Imutável depois do merge (REL001).
+alvos:
+  saudacao-api:
+    digest: sha256:739e529e3b7c8bc64875a64e93f8377d776c9d95826042c5a34e85faf5d66911
+    imagem: ghcr.io/ever-sandbox/saudacao-api
+    versao: 0.1.0
+candidata: 1
+commit: 14af0622993b59381c169b4645d2d3f74b90e977
+de: homolog
+para: prod
