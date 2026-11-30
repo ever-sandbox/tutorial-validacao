@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: saudacao-api
+  labels: {app: saudacao-api}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: saudacao-api}
+  template:
+    metadata:
+      labels: {app: saudacao-api}
+    spec:
+      securityContext: {runAsNonRoot: true}
+      containers:
+        - name: saudacao-api
+          # Nome igual ao dos overlays: o Kustomize troca pelo digest promovido.
+          image: ghcr.io/ever-sandbox/saudacao-api
+          ports:
+            - containerPort: 8080
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+            limits: {memory: 256Mi}
