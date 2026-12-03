@@ -30,7 +30,7 @@ seguranca:
   modo: observe              # observe | warn | block (secrets e compliance sempre bloqueiam)
 
 engine:
-  ref: hermes/v0.31.0
+  ref: hermes/v0.32.0
 
 alvos:
   smoke:
