@@ -1,8 +1,9 @@
 alvo: saudacao-api
 assinada: false
-candidata: 1
-commit: 72557839e790c7c1fc319b566677bc7dc9fa1636
-digest: sha256:739e529e3b7c8bc64875a64e93f8377d776c9d95826042c5a34e85faf5d66911
-execucao: https://github.com/ever-sandbox/tutorial-validacao/actions/runs/46331173954
+candidata: 3
+commit: 51a492d3e96987803dc15dd610f3440311a2b1d7
+digest: sha256:902e92450c6d5c5dfa5fff362f1c8ec38fcf3a3d6d9feaa44810879c4ffddd74
+execucao: https://github.com/ever-sandbox/tutorial-validacao/actions/runs/47253054757
+hash_conteudo: sha256:e4e196260422a49c13d015c0529c3138e07495dbd8893b0e73050f65eea263e3
 imagem: ghcr.io/ever-sandbox/saudacao-api
 versao: 0.1.0
